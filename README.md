@@ -11,5 +11,6 @@ I write software that I want to use: audio tools, small native apps, web backend
 | [bkd](https://github.com/zelkru/bkd) | Multi-tenant appointment booking platform | TypeScript, NestJS, Next.js |
 | [jot](https://github.com/zelkru/jot) | Tiny native notepad with live Markdown | Rust, egui |
 | [dots](https://github.com/zelkru/dots) | My dotfiles | PowerShell, shell |
+| [dojo](https://github.com/zelkru/dojo) | Small practice projects | Java, PHP, SQL |
 
 <img src="https://komarev.com/ghpvc/?username=zelkru&color=000000" alt="profile views" />

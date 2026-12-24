@@ -8,7 +8,7 @@ I write software that I want to use: audio tools, small native apps, web backend
 |---|---|---|
 | [ovra](https://github.com/zelkru/ovra) | Real-time audio mixer for Windows and Linux | Rust |
 | [hook](https://github.com/zelkru/relay) | Multi-tenant webhook delivery with retries, signing and a dashboard | Java, Spring Boot, Next.js |
-| [cita](https://github.com/zelkru/cita) | Multi-tenant appointment booking platform | TypeScript, NestJS, Next.js |
+| [bkd](https://github.com/zelkru/bkd) | Multi-tenant appointment booking platform | TypeScript, NestJS, Next.js |
 | [jot](https://github.com/zelkru/jot) | Tiny native notepad with live Markdown | Rust, egui |
 | [dots](https://github.com/zelkru/dots) | My dotfiles | PowerShell, shell |
 
